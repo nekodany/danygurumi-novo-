@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10132F">
+
+    <title>Encomendas Personalizadas | Danygurumi</title>
+    <meta name="description" content="Peça sua criação personalizada na Danygurumi. Conte sua ideia e envie uma imagem de referência.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="encomendas.css">
+</head>
+
+<body class="pagina-encomenda">
+
+    <!-- CARRINHO FLUTUANTE -->
+    <a href="carrinho.html" class="botao-carrinho-flutuante">
+        <span class="icone-carrinho">🛍️</span>
+        <span class="quantidade-carrinho" id="quantidade-carrinho">0 itens</span>
+        <span class="valor-carrinho-flutuante" id="valor-carrinho-flutuante">R$ 0,00</span>
+    </a>
+
+    <!-- CABEÇALHO -->
+    <header class="topo">
+        <a href="index.html" class="logo">danygurumi<span>♡</span></a>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="loja.html">Loja</a>
+            <a href="montesuapeca.html">Monte sua peça</a>
+            <a href="encomendas.html" class="ativo">Encomendas</a>
+            <a href="sobre.html">Sobre nós</a>
+            <a href="comunidade.html">Comunidade</a>
+        </nav>
+    </header>
+
+    <main class="conteudo-encomenda">
+
+        <!-- BOTÃO VOLTAR -->
+        <button
+            class="voltar-encomenda"
+            type="button"
+            onclick="history.length > 1 ? history.back() : location.href='loja.html'">
+            ← VOLTAR
+        </button>
+
+        <!-- CENÁRIO PRINCIPAL -->
+        <section class="banner-encomenda">
+
+            <div class="banner-encomenda-conteudo">
+
+                <span class="detalhe-encomenda">
+                    ✦ UM UNIVERSO FEITO À MÃO ✦
+                </span>
+
+                <h1>ENCOMENDAS</h1>
+
+                <p>
+                    Sua imaginação encontra nossas mãos.
+                    Vamos criar algo especial?
+                </p>
+
+                <span class="coracao-encomenda">♡</span>
+
+            </div>
+
+            <!-- IMAGENS FLUTUANTES -->
+            <div class="foto-encomenda foto-encomenda-1">
+                <img src="imagens/amigurumi-flor-azul.jpg" alt="Almofada de flor artesanal">
+                <span>♡</span>
+            </div>
+
+            <div class="foto-encomenda foto-encomenda-2">
+                <img src="imagens/amigurumi-abelha1.jpg" alt="Amigurumi abelha">
+            </div>
+
+            <div class="foto-encomenda foto-encomenda-3">
+                <img src="imagens/cardigan-preto-2cores.jpg" alt="Cardigan artesanal">
+            </div>
+
+            <!-- ESTRELAS -->
+            <span class="estrela-encomenda estrela-encomenda-1">✦</span>
+            <span class="estrela-encomenda estrela-encomenda-2">✧</span>
+            <span class="estrela-encomenda estrela-encomenda-3">✦</span>
+            <span class="estrela-encomenda estrela-encomenda-4">✧</span>
+
+            <!-- CARTÃO LATERAL -->
+            <div class="painel-encomenda-lateral">
+                <span>WELCOME TO</span>
+                <strong>DANYGURUMI</strong>
+                <small>handmade universe</small>
+            </div>
+
+            <!-- FORMULÁRIO -->
+            <section class="formulario-encomenda">
+
+                <div class="titulo-formulario-encomenda">
+                    <span>✧ SUA IDEIA COMEÇA AQUI ✧</span>
+                    <h2>Vamos criar juntas?</h2>
+                    <p>
+                        Conte o que você gostaria de encomendar.
+                        Cada detalhe ajuda a transformar sua ideia em uma peça única.
+                    </p>
+                </div>
+
+                <form id="form-encomenda">
+
+                    <div class="campo-encomenda">
+                        <label for="nome-cliente">Como podemos chamar você?</label>
+                        <input
+                            type="text"
+                            id="nome-cliente"
+                            name="nome"
+                            placeholder="Seu nome"
+                            required
+                        >
+                    </div>
+
+                    <div class="campo-encomenda">
+                        <label for="nome-peca">O que você gostaria de encomendar?</label>
+                        <input
+                            type="text"
+                            id="nome-peca"
+                            name="peca"
+                            placeholder="Ex.: Uma bonequinha, um bichinho, uma manta..."
+                            required
+                        >
+                    </div>
+
+                    <div class="campo-encomenda">
+                        <label for="descricao-peca">Conte como você imagina sua peça</label>
+                        <textarea
+                            id="descricao-peca"
+                            name="descricao"
+                            rows="5"
+                            placeholder="Descreva as cores, o tamanho, os detalhes e tudo o que gostaria..."
+                            required
+                        ></textarea>
+                    </div>
+
+                    <div class="campo-encomenda">
+                        <label for="imagem-referencia">Imagem de inspiração</label>
+
+                        <div class="upload-encomenda">
+                            <input
+                                type="file"
+                                id="imagem-referencia"
+                                name="imagem"
+                                accept="image/*"
+                            >
+
+                            <label for="imagem-referencia" class="botao-escolher-imagem">
+                                <span>✧</span>
+                                ESCOLHER IMAGEM
+                            </label>
+
+                            <p id="nome-imagem-encomenda">
+                                Você pode enviar uma foto de referência da peça desejada.
+                            </p>
+
+                            <div id="previa-imagem-encomenda" hidden>
+                                <img id="imagem-encomenda-preview" src="" alt="Prévia da imagem selecionada">
+                                <button type="button" id="remover-imagem-encomenda">
+                                    Remover imagem
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p class="aviso-instagram-encomenda">
+                        ✦ Ao continuar, sua mensagem será preparada para o Instagram.
+                        Você poderá anexar sua imagem diretamente na conversa.
+                    </p>
+
+                    <button type="submit" class="botao-enviar-encomenda">
+                        ✨ ENVIAR MINHA ENCOMENDA
+                    </button>
+
+                    <p id="mensagem-encomenda" class="mensagem-encomenda" role="status"></p>
+
+                </form>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape-inicial">
+
+        <a class="logo" href="index.html">danygurumi<span>♡</span></a>
+
+        <p>Feito à mão com amor, fio por fio.</p>
+
+        <a
+            class="botao-instagram"
+            href="https://www.instagram.com/danygurumi.atelie?fqnt=bzBlY2RpOGxkd2hk"
+            target="_blank"
+            rel="noopener noreferrer">
+            ♡ Conheça nosso Instagram
+        </a>
+
+        <p class="direitos">
+            © 2026 Danygurumi. Feito à mão com carinho.
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="encomendas.js"></script>
+
+</body>
+</html>
